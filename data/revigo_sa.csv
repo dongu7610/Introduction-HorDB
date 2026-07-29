@@ -1,0 +1,62 @@
+term_ID,description,frequency,plot_X,plot_Y,plot_size,log10 p-value,uniqueness,dispensability,representative,eliminated
+GO:0007275,"multicellular organism development",1.559%,-5.528,-2.165,5.301,-7.3979,0.908,0.000,7275,0
+GO:0048856,"anatomical structure development",2.540%,null,null,5.513,-3.9208,0.917,0.886,7275,1
+GO:0009791,"post-embryonic development",0.163%,null,null,4.320,-1.4559,0.915,0.742,7275,1
+GO:0008152,"metabolic process",75.387%,-4.916,-4.468,6.986,-1.4559,0.992,0.000,8152,0
+GO:0009628,"response to abiotic stimulus",0.571%, 0.015, 6.529,4.865,-5.6383,0.918,0.000,9628,0
+GO:0009987,"cellular process",63.780%,-1.823,-3.813,6.913,-1.4685,0.988,0.000,9987,0
+GO:0032501,"multicellular organismal process",2.373%, 5.519,-7.280,5.483,-7.2840,0.968,0.000,32501,0
+GO:0032502,"developmental process",2.812%,-1.956,-7.066,5.557,-6.9586,0.968,0.000,32502,0
+GO:0042592,"homeostatic process",1.661%, 2.206,-7.197,5.329,-5.7696,0.792,0.000,42592,0
+GO:0043687,"post-translational protein modification",0.028%, 7.131, 4.270,3.562,-5.0044,0.877,0.000,43687,0
+GO:0044085,"cellular component biogenesis",4.355%,-3.557, 4.509,5.747,-6.9586,0.846,0.000,44085,0
+GO:0016043,"cellular component organization",7.239%,null,null,5.968,-1.0605,0.808,0.780,44085,1
+GO:0046907,"intracellular transport",1.564%,-5.583, 0.851,5.302,-3.3372,0.896,0.000,46907,0
+GO:0051649,"establishment of localization in cell",1.679%,null,null,5.333,-0.7959,0.896,0.925,46907,1
+GO:0050896,"response to stimulus",12.210%,-0.419,-5.012,6.195,-6.0757,0.971,0.000,50896,0
+GO:0051179,"localization",18.495%, 0.265, 2.678,6.375,-5.0044,0.973,0.000,51179,0
+GO:0065007,"biological regulation",20.498%,-2.368,-0.774,6.420,-3.1739,0.974,0.000,65007,0
+GO:0009056,"catabolic process",4.820%,-1.693, 1.805,5.791,-2.0269,0.942,0.012,9056,0
+GO:0043170,"macromolecule metabolic process",39.491%, 5.208,-2.508,6.705,-9.2076,0.876,0.049,43170,0
+GO:0009058,"biosynthetic process",31.611%,-3.797,-3.062,6.608,-6.3565,0.934,0.067,9058,0
+GO:0006807,"nitrogen compound metabolic process",38.744%,-3.419,-5.875,6.696,-4.0969,0.934,0.074,6807,0
+GO:0044237,"cellular metabolic process",53.061%, 1.784,-0.920,6.833,-0.4949,0.887,0.089,44237,0
+GO:0044255,"cellular lipid metabolic process",2.704%, 4.822, 6.084,5.540,-1.1192,0.873,0.105,44255,0
+GO:0044260,"cellular macromolecule metabolic process",34.276%, 6.198,-0.786,6.643,-7.7959,0.761,0.224,44260,0
+GO:0006629,"lipid metabolic process",3.522%, 4.128, 6.366,5.655,-0.9586,0.891,0.226,6629,0
+GO:0006139,"nucleobase-containing compound metabolic process",26.547%, 5.765, 1.704,6.532,-3.6383,0.800,0.248,6139,0
+GO:0044249,"cellular biosynthetic process",30.048%, 5.656, 2.441,6.586,-5.0555,0.789,0.262,44249,0
+GO:0009416,"response to light stimulus",0.157%, 1.011, 6.698,4.304,-1.2366,0.906,0.318,9416,0
+GO:0009314,"response to radiation",0.193%,null,null,4.394,-1.1805,0.906,0.808,9416,1
+GO:0043412,"macromolecule modification",9.785%, 7.516,-2.483,6.099,-2.9586,0.837,0.331,43412,0
+GO:0065008,"regulation of biological quality",3.395%, 1.869,-6.975,5.639,-0.8539,0.773,0.337,65008,0
+GO:0051641,"cellular localization",2.041%,-5.209, 1.094,5.418,-0.6576,0.914,0.342,51641,0
+GO:0044267,"cellular protein metabolic process",14.293%, 6.942, 0.571,6.263,-5.4202,0.774,0.373,44267,0
+GO:0019538,"protein metabolic process",18.489%, 7.531,-1.260,6.375,-5.7696,0.812,0.408,19538,0
+GO:0010467,"gene expression",19.671%, 7.307,-1.786,6.402,-4.2076,0.817,0.417,10467,0
+GO:0006950,"response to stress",4.575%, 0.504, 6.731,5.769,-3.6383,0.911,0.448,6950,0
+GO:0010468,"regulation of gene expression",10.815%, 5.225,-3.876,6.142,-2.0410,0.566,0.449,10468,0
+GO:0080090,"regulation of primary metabolic process",11.675%,null,null,6.175,-1.5376,0.618,0.872,10468,1
+GO:0009889,"regulation of biosynthetic process",10.834%,null,null,6.143,-1.5686,0.603,0.857,10468,1
+GO:0031323,"regulation of cellular metabolic process",11.662%,null,null,6.175,-1.4685,0.603,0.872,10468,1
+GO:0031326,"regulation of cellular biosynthetic process",10.816%,null,null,6.142,-1.5686,0.575,0.890,10468,1
+GO:0010556,"regulation of macromolecule biosynthetic process",10.749%,null,null,6.140,-1.6021,0.541,0.850,10468,1
+GO:0019219,"regulation of nucleobase-containing compound metabolic process",10.258%,null,null,6.119,-1.6021,0.581,0.831,10468,1
+GO:0060255,"regulation of macromolecule metabolic process",11.716%,null,null,6.177,-2.0000,0.569,0.857,10468,1
+GO:0051171,"regulation of nitrogen compound metabolic process",10.926%,null,null,6.147,-1.5850,0.628,0.859,10468,1
+GO:0006810,"transport",17.616%,-5.418, 0.574,6.354,-5.1427,0.900,0.489,6810,0
+GO:0051234,"establishment of localization",17.756%,null,null,6.358,-5.1192,0.901,0.794,6810,1
+GO:0034645,"cellular macromolecule biosynthetic process",19.291%, 6.543,-0.112,6.394,-4.1805,0.716,0.553,34645,0
+GO:0009059,"macromolecule biosynthetic process",19.548%, 7.230,-0.601,6.399,-4.9208,0.763,0.556,9059,0
+GO:0042221,"response to chemical",3.071%, 0.445, 6.464,5.595,-0.7212,0.912,0.562,42221,0
+GO:0019222,"regulation of metabolic process",11.942%, 2.551,-6.905,6.185,-1.8239,0.698,0.609,19222,0
+GO:0006464,"cellular protein modification process",7.726%, 7.663, 0.802,5.996,-3.4437,0.789,0.611,6464,0
+GO:0043933,"macromolecular complex subunit organization",2.371%,-3.759, 4.511,5.483,-5.0706,0.823,0.653,43933,0
+GO:0022607,"cellular component assembly",2.484%,-3.403, 4.713,5.503,-6.0177,0.809,0.658,22607,0
+GO:0070271,"protein complex biogenesis",0.963%,null,null,5.092,-5.7447,0.848,0.719,22607,1
+GO:0006461,"protein complex assembly",0.960%,null,null,5.091,-5.7447,0.819,0.826,22607,1
+GO:0065003,"macromolecular complex assembly",1.497%,null,null,5.283,-5.3098,0.813,0.759,22607,1
+GO:0006351,"transcription, DNA-templated",10.659%, 6.787, 0.142,6.136,-2.1367,0.699,0.676,6351,0
+GO:0006355,"regulation of transcription, DNA-templated",9.917%,null,null,6.105,-1.6576,0.517,0.876,6351,1
+GO:0050794,"regulation of cellular process",18.840%, 2.617,-6.410,6.383,-1.4559,0.660,0.698,50794,0
+GO:0050789,"regulation of biological process",19.373%,null,null,6.395,-1.5376,0.702,0.761,50794,1

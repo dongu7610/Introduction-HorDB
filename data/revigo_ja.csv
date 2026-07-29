@@ -1,0 +1,76 @@
+term_ID,description,frequency,plot_X,plot_Y,plot_size,log10 p-value,uniqueness,dispensability,representative,eliminated
+GO:0006810,"transport",17.616%, 5.645, 3.165,6.354,-2.8539,0.941,0.000,6810,0
+GO:0051234,"establishment of localization",17.756%,null,null,6.358,-2.8539,0.941,0.794,6810,1
+GO:0007275,"multicellular organism development",1.559%, 3.619, 5.498,5.301,-11.1024,0.878,0.000,7275,0
+GO:0048856,"anatomical structure development",2.540%,null,null,5.513,-7.7959,0.918,0.886,7275,1
+GO:0009791,"post-embryonic development",0.163%,null,null,4.320,-1.3188,0.892,0.742,7275,1
+GO:0008152,"metabolic process",75.387%, 3.865,-1.665,6.986,-1.8239,0.993,0.000,8152,0
+GO:0009751,"response to salicylic acid",0.013%, 3.953,-5.109,3.212,-8.8861,0.893,0.000,9751,0
+GO:0009737,"response to abscisic acid",0.029%,null,null,3.572,-2.2518,0.889,0.781,9751,1
+GO:0009987,"cellular process",63.780%, 1.402, 2.796,6.913,-1.8239,0.990,0.000,9987,0
+GO:0032501,"multicellular organismal process",2.373%, 6.623,-1.392,5.483,-10.8539,0.974,0.000,32501,0
+GO:0032502,"developmental process",2.812%, 6.547, 0.121,5.557,-10.2518,0.974,0.000,32502,0
+GO:0043687,"post-translational protein modification",0.028%,-2.013,-7.202,3.562,-4.5850,0.879,0.000,43687,0
+GO:0050896,"response to stimulus",12.210%, 5.437,-1.166,6.195,-4.1675,0.976,0.000,50896,0
+GO:0051179,"localization",18.495%, 3.282, 1.089,6.375,-2.6990,0.978,0.000,51179,0
+GO:0065007,"biological regulation",20.498%, 0.808,-0.981,6.420,-9.9208,0.979,0.000,65007,0
+GO:0009056,"catabolic process",4.820%, 2.272,-0.679,5.791,-3.2291,0.941,0.012,9056,0
+GO:0006790,"sulfur compound metabolic process",1.822%,-2.260,-2.930,5.369,-4.4437,0.892,0.049,6790,0
+GO:0043170,"macromolecule metabolic process",39.491%,-3.636,-5.538,6.705,-14.4815,0.861,0.049,43170,0
+GO:0009058,"biosynthetic process",31.611%,-0.109, 0.683,6.608,-14.2596,0.928,0.067,9058,0
+GO:0006807,"nitrogen compound metabolic process",38.744%, 4.691, 1.633,6.696,-10.2518,0.926,0.074,6807,0
+GO:0044248,"cellular catabolic process",3.266%,-3.917, 3.439,5.622,-0.6576,0.876,0.080,44248,0
+GO:0044238,"primary metabolic process",53.743%,-0.215,-3.967,6.839,-0.4559,0.923,0.090,44238,0
+GO:0032787,"monocarboxylic acid metabolic process",2.485%,-3.190, 6.290,5.504,-7.4437,0.752,0.104,32787,0
+GO:0044249,"cellular biosynthetic process",30.048%,-7.248, 0.312,6.586,-14.2596,0.744,0.129,44249,0
+GO:0019748,"secondary metabolic process",0.138%,-0.386, 6.804,4.247,-0.4437,0.899,0.153,19748,0
+GO:0009404,"toxin metabolic process",0.039%, 0.755, 6.528,3.694,-4.1549,0.864,0.162,9404,0
+GO:0019538,"protein metabolic process",18.489%,-5.241,-5.626,6.375,-11.3768,0.814,0.171,19538,0
+GO:0044237,"cellular metabolic process",53.061%,-6.716, 0.067,6.833,-1.0757,0.872,0.177,44237,0
+GO:0031323,"regulation of cellular metabolic process",11.662%,-5.758, 1.726,6.175,-8.8861,0.651,0.178,31323,0
+GO:0080090,"regulation of primary metabolic process",11.675%,null,null,6.175,-7.4089,0.686,0.871,31323,1
+GO:0009889,"regulation of biosynthetic process",10.834%,null,null,6.143,-7.4949,0.648,0.856,31323,1
+GO:0010468,"regulation of gene expression",10.815%,null,null,6.142,-6.2218,0.634,0.856,31323,1
+GO:0031326,"regulation of cellular biosynthetic process",10.816%,null,null,6.142,-7.4949,0.605,0.890,31323,1
+GO:0010556,"regulation of macromolecule biosynthetic process",10.749%,null,null,6.140,-7.6021,0.587,0.873,31323,1
+GO:0019219,"regulation of nucleobase-containing compound metabolic process",10.258%,null,null,6.119,-7.6021,0.622,0.860,31323,1
+GO:0006355,"regulation of transcription, DNA-templated",9.917%,null,null,6.105,-6.9586,0.553,0.839,31323,1
+GO:0006351,"transcription, DNA-templated",10.659%,null,null,6.136,-6.4202,0.684,0.876,31323,1
+GO:0060255,"regulation of macromolecule metabolic process",11.716%,null,null,6.177,-6.9586,0.636,0.872,31323,1
+GO:0051171,"regulation of nitrogen compound metabolic process",10.926%,null,null,6.147,-7.5229,0.691,0.858,31323,1
+GO:0006629,"lipid metabolic process",3.522%,-2.283, 6.218,5.655,-1.6778,0.836,0.223,6629,0
+GO:0006139,"nucleobase-containing compound metabolic process",26.547%,-7.257,-0.897,6.532,-6.0000,0.767,0.235,6139,0
+GO:0006725,"cellular aromatic compound metabolic process",29.628%,-7.146, 1.814,6.580,-7.5229,0.835,0.246,6725,0
+GO:0046483,"heterocycle metabolic process",29.664%,-7.625, 1.927,6.580,-2.8861,0.834,0.246,46483,0
+GO:0043412,"macromolecule modification",9.785%,-4.433,-6.325,6.099,-4.1487,0.841,0.280,43412,0
+GO:0006950,"response to stress",4.575%, 2.975,-6.125,5.769,-5.5528,0.888,0.306,6950,0
+GO:0044267,"cellular protein metabolic process",14.293%,-5.992,-3.590,6.263,-7.0000,0.768,0.309,44267,0
+GO:0042180,"cellular ketone metabolic process",0.423%,-1.783, 7.068,4.735,-3.2840,0.814,0.350,42180,0
+GO:0009416,"response to light stimulus",0.157%, 2.403,-6.345,4.304,-1.2007,0.895,0.387,9416,0
+GO:0009314,"response to radiation",0.193%,null,null,4.394,-1.1367,0.894,0.808,9416,1
+GO:0044260,"cellular macromolecule metabolic process",34.276%,-6.121,-2.515,6.643,-11.1739,0.746,0.408,44260,0
+GO:0010467,"gene expression",19.671%,-4.956,-5.946,6.402,-5.1308,0.820,0.417,10467,0
+GO:0009628,"response to abiotic stimulus",0.571%, 3.855,-5.476,4.865,-3.2757,0.901,0.448,9628,0
+GO:0010035,"response to inorganic substance",0.317%, 3.253,-5.562,4.609,-6.5686,0.886,0.459,10035,0
+GO:0034641,"cellular nitrogen compound metabolic process",34.137%,-7.347, 1.380,6.641,-3.8861,0.804,0.484,34641,0
+GO:0006631,"fatty acid metabolic process",0.878%,-2.349, 6.820,5.052,-7.0655,0.744,0.525,6631,0
+GO:0008610,"lipid biosynthetic process",2.123%,null,null,5.435,-6.0410,0.739,0.752,6631,1
+GO:0044255,"cellular lipid metabolic process",2.704%,null,null,5.540,-2.7447,0.767,0.865,6631,1
+GO:0006082,"organic acid metabolic process",9.086%,-3.941, 5.111,6.067,-3.3665,0.735,0.526,6082,0
+GO:0019438,"aromatic compound biosynthetic process",16.954%,-7.775,-0.117,6.338,-4.0132,0.752,0.552,19438,0
+GO:0034645,"cellular macromolecule biosynthetic process",19.291%,-6.448,-2.538,6.394,-8.1487,0.692,0.553,34645,0
+GO:0009059,"macromolecule biosynthetic process",19.548%,-6.051,-4.131,6.399,-8.1487,0.744,0.556,9059,0
+GO:0042221,"response to chemical",3.071%, 3.004,-5.985,5.595,-4.2518,0.890,0.562,42221,0
+GO:0010228,"vegetative to reproductive phase transition of meristem",0.011%, 4.234, 5.169,3.166,-3.2757,0.906,0.593,10228,0
+GO:0006811,"ion transport",5.344%, 5.719, 2.975,5.836,-0.6021,0.943,0.609,6811,0
+GO:0006464,"cellular protein modification process",7.726%,-5.703,-4.529,5.996,-4.7696,0.786,0.611,6464,0
+GO:0019222,"regulation of metabolic process",11.942%,-2.526, 1.169,6.185,-8.1487,0.758,0.619,19222,0
+GO:0046394,"carboxylic acid biosynthetic process",4.159%,-4.317, 5.033,5.727,-7.4089,0.675,0.644,46394,0
+GO:0016053,"organic acid biosynthetic process",4.171%,null,null,5.728,-7.4089,0.677,0.851,46394,1
+GO:0043436,"oxoacid metabolic process",9.006%,null,null,6.063,-3.3665,0.709,0.902,46394,1
+GO:0019752,"carboxylic acid metabolic process",8.831%,null,null,6.054,-3.3665,0.709,0.781,46394,1
+GO:0006633,"fatty acid biosynthetic process",0.617%,null,null,4.899,-6.3979,0.711,0.737,46394,1
+GO:0010033,"response to organic substance",0.900%, 3.187,-5.726,5.062,-4.5376,0.879,0.645,10033,0
+GO:0009407,"toxin catabolic process",0.000%, 0.815, 5.558,1.806,-4.1549,0.881,0.655,9407,0
+GO:0050794,"regulation of cellular process",18.840%,-3.879, 0.775,6.383,-7.7696,0.720,0.698,50794,0
+GO:0050789,"regulation of biological process",19.373%,null,null,6.395,-6.9208,0.777,0.761,50794,1
