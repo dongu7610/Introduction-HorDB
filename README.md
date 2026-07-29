@@ -64,54 +64,16 @@ Example of the `candidate-genes` search, showing the candidate gene table and as
 ## Data Resources
 
 ### SA candidate transcripts
-[`data/sa_candidate_transcripts.txt`](data/sa_candidate_transcripts.txt) — SA-associated candidate transcript IDs (199 transcripts).
-
-```
-AT2G21900.1
-AT3G28550.1
-AT5G45180.1
-AT4G30230.1
-AT5G01900.1
-...
-```
+[`data/sa_candidate_transcripts.txt`](data/sa_candidate_transcripts.txt) — SA-associated candidate transcript IDs (199 transcripts), selected by Random Forest feature importance (see Figure 2). This is the same list returned by the `candidate-genes` search on the HormoneDB website when filtered to SA.
 
 ### JA candidate transcripts
-[`data/ja_candidate_transcripts.txt`](data/ja_candidate_transcripts.txt) — JA-associated candidate transcript IDs (264 transcripts).
-
-```
-AT1G12010.1
-AT1G67590.1
-AT3G07310.1
-AT3G19000.1
-AT4G37330.1
-...
-```
+[`data/ja_candidate_transcripts.txt`](data/ja_candidate_transcripts.txt) — JA-associated candidate transcript IDs (264 transcripts), selected by Random Forest feature importance (see Figure 2). This is the same list returned by the `candidate-genes` search on the HormoneDB website when filtered to JA.
 
 ### SA REVIGO results
-[`data/revigo_sa.csv`](data/revigo_sa.csv) — REVIGO summary of the GO enrichment results for SA candidate transcripts (61 GO terms).
-
-| term_ID | description | frequency | plot_X | plot_Y | plot_size | log10 p-value | uniqueness | dispensability | representative | eliminated |
-|---|---|---|---|---|---|---|---|---|---|---|
-| GO:0007275 | multicellular organism development | 1.559% | -5.528 | -2.165 | 5.301 | -7.3979 | 0.908 | 0.000 | 7275 | 0 |
-| GO:0048856 | anatomical structure development | 2.540% | null | null | 5.513 | -3.9208 | 0.917 | 0.886 | 7275 | 1 |
-| GO:0009791 | post-embryonic development | 0.163% | null | null | 4.320 | -1.4559 | 0.915 | 0.742 | 7275 | 1 |
-| GO:0008152 | metabolic process | 75.387% | -4.916 | -4.468 | 6.986 | -1.4559 | 0.992 | 0.000 | 8152 | 0 |
-| GO:0009628 | response to abiotic stimulus | 0.571% | 0.015 | 6.529 | 4.865 | -5.6383 | 0.918 | 0.000 | 9628 | 0 |
-
-*(showing the first 5 of 61 rows — see the full file for the complete result)*
+[`data/revigo_sa.csv`](data/revigo_sa.csv) — REVIGO summary of the GO enrichment results for the SA candidate transcripts above (61 GO terms), corresponding to the SA REVIGO plot in Figure 2.
 
 ### JA REVIGO results
-[`data/revigo_ja.csv`](data/revigo_ja.csv) — REVIGO summary of the GO enrichment results for JA candidate transcripts (75 GO terms).
-
-| term_ID | description | frequency | plot_X | plot_Y | plot_size | log10 p-value | uniqueness | dispensability | representative | eliminated |
-|---|---|---|---|---|---|---|---|---|---|---|
-| GO:0006810 | transport | 17.616% | 5.645 | 3.165 | 6.354 | -2.8539 | 0.941 | 0.000 | 6810 | 0 |
-| GO:0051234 | establishment of localization | 17.756% | null | null | 6.358 | -2.8539 | 0.941 | 0.794 | 6810 | 1 |
-| GO:0007275 | multicellular organism development | 1.559% | 3.619 | 5.498 | 5.301 | -11.1024 | 0.878 | 0.000 | 7275 | 0 |
-| GO:0048856 | anatomical structure development | 2.540% | null | null | 5.513 | -7.7959 | 0.918 | 0.886 | 7275 | 1 |
-| GO:0009791 | post-embryonic development | 0.163% | null | null | 4.320 | -1.3188 | 0.892 | 0.742 | 7275 | 1 |
-
-*(showing the first 5 of 75 rows — see the full file for the complete result)*
+[`data/revigo_ja.csv`](data/revigo_ja.csv) — REVIGO summary of the GO enrichment results for the JA candidate transcripts above (75 GO terms), corresponding to the JA REVIGO plot in Figure 2.
 
 ## Citation
 
